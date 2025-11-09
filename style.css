@@ -1,0 +1,13 @@
+.MainNav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.ul{
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+}
+.Header{
+    text-align: center;
+}
